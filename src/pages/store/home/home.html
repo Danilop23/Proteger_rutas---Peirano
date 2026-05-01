@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Store</title>
+
+<style>
+
+body{
+font-family:Arial;
+max-width:700px;
+margin:auto;
+padding:20px;
+}
+
+h1{
+text-align:center;
+}
+
+input,select{
+padding:10px;
+margin:10px 5px 15px 0;
+}
+
+button{
+padding:8px 15px;
+cursor:pointer;
+}
+
+div{
+margin-bottom:15px;
+padding:10px;
+border:1px solid #ddd;
+border-radius:8px;
+}
+
+a{
+display:inline-block;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Food Store</h1>
+
+<input
+type="text"
+id="search"
+placeholder="Buscar productos..."
+>
+
+<select id="categoryFilter">
+<option value="all">Todas</option>
+<option value="Comidas">Comidas</option>
+<option value="Bebidas">Bebidas</option>
+</select>
+
+<div id="products"></div>
+
+<a href="../cart/cart.html">
+Ir al carrito
+</a>
+
+<script type="module" src="./home.ts"></script>
+
+</body>
+</html>

@@ -1,7 +1,6 @@
-import type { Rol } from "./Rol";
-
-export interface IUser {
-  email: string;
-  loggedIn: boolean;
-  role: Rol;
+export interface IUser{
+ email:string;
+ password?:string;
+ role:string;
+ loggedIn:boolean;
 }

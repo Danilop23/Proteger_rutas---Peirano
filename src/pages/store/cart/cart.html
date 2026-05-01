@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Carrito</title>
+
+<style>
+
+body{
+font-family:Arial;
+max-width:700px;
+margin:auto;
+padding:20px;
+}
+
+h1{
+text-align:center;
+}
+
+button{
+padding:10px 16px;
+cursor:pointer;
+margin-top:10px;
+}
+
+div{
+margin-bottom:15px;
+padding:10px;
+border:1px solid #ddd;
+border-radius:8px;
+}
+
+a{
+display:inline-block;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>Mi Carrito</h1>
+
+<div id="cart"></div>
+
+<h2 id="total"></h2>
+
+<button id="clearCart">
+Vaciar carrito
+</button>
+
+<br>
+
+<a href="../home/home.html">
+Volver al catálogo
+</a>
+
+<script type="module" src="./cart.ts"></script>
+
+</body>
+</html>
